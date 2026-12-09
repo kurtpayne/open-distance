@@ -170,7 +170,7 @@ def main(argv):
 
     # Dedup + dense ids.
     used = set()
-    for _, _, refs in all_ways:
+    for _, refs in all_ways:
         for r in refs:
             if r in node_coords:
                 used.add(r)
